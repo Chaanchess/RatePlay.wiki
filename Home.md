@@ -1,1 +1,1 @@
-Welcome to the RatePlay wiki!
+Bienvenido a la wiki de Rate & Play.
