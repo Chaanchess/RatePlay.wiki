@@ -9,4 +9,4 @@ Esta colección pertenece a los juegos añadidos a favoritos.
 Esta colección pertenece a todos los juegos añadidos.
 
 # Plan de pruebas de Rate & Play:
-![plandepruebas]https://github.com/Chaanchess/RatePlay/blob/master/Plan%20de%20pruebas.pdf
+![plandepruebas](https://github.com/Chaanchess/RatePlay/blob/master/Plan%20de%20pruebas.pdf)
