@@ -7,7 +7,7 @@
 [PDF del manual de usuario](https://github.com/Chaanchess/RatePlay/blob/master/Manual%20Rate%26Play.pdf)
 
 ## Presentación de Rate & Play:
-[Presentación](https://view.genial.ly/5c7c142f7d15495764f8b66c/presentacion-randp)
+[Presentación en Genially](https://view.genial.ly/5c7c142f7d15495764f8b66c/presentacion-randp)
 
 ## Documentación CompoDoc:
 [Documentación](https://chaanchess.github.io/RatePlay/overview.html)
