@@ -11,3 +11,6 @@
 
 ## Documentación CompoDoc:
 [Documentación](https://chaanchess.github.io/RatePlay/overview.html)
+
+## Prueba mi aplicación a tiempo real:
+[Rate & Play](https://rateandplay-f331a.firebaseapp.com)
