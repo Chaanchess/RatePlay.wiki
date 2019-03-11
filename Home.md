@@ -14,3 +14,6 @@
 
 ## Prueba mi aplicación a tiempo real:
 [Rate & Play](https://rateandplay-f331a.firebaseapp.com)
+
+## Página web de Rate & Play:
+[Página web](http://rateandplay.epizy.com/?i=1)
